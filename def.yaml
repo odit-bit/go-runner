@@ -1,0 +1,9 @@
+﻿name: "test"
+
+steps:
+  - name: test
+    image: golang:1.24-alpine
+    run: go test -v ./...
+  - name: build
+    image: golang:1.24-alpine
+    run: go build ./main.go
